@@ -3,7 +3,7 @@
 Full Stack Developer with 4 years of experience, currently at **CEA - Artes Eletrônicas**, a software house in São Paulo, Brazil 🇧🇷.
 I build web apps end-to-end with **Laravel + React + Inertia.js + TypeScript**.
 
-🎓 Telecommunications Engineer (Estácio, 2016)
+🎓 Telecommunications Engineer (Estácio, 2016) <br>
 💬 Ask me about: Laravel, React, Inertia
 
 ### 🛠 Stack
@@ -17,7 +17,7 @@ I build web apps end-to-end with **Laravel + React + Inertia.js + TypeScript**.
 ### 📊 Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharsila&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharsila&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&hide=html,css,scss" alt="Top languages" />
 </p>
 
 ### 📫 Contact
