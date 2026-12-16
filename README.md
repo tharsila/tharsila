@@ -1,40 +1,30 @@
-## Hey there! I’m Tharsila Borges ✌
+## Hey there! I'm Tharsila Borges ✌
 
-I am a Telecommunications Engineer graduated from "Estácio” in 2016. At the present time, I'm a Full Stack Developer at CEA - Artes Eletrônicas.
+Full Stack Developer with 4 years of experience, currently at **CEA - Artes Eletrônicas**, a software house in São Paulo, Brazil 🇧🇷.
+I build web apps end-to-end with **Laravel + React + Inertia.js + TypeScript**.
 
-<div>
-  <a href="https://github.com/tharsila">
-    
- <img align="center" width ="430px" src="https://github-readme-stats.vercel.app/api?username=tharsila&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-         
- <img align="center" width="400px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharsila&layout=compact&langs_count=7&theme=tokyonight&include_all_commits=true&count_private=true"/>
-</a>
-  
- ## My Skills
-  
- <div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="SASS" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/sass/sass-original.svg"> 
-  <img align="center" alt="React" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg">
-  <img align="center" alt="MUI" height="30" width="40"src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg">
-  <img align="center" alt="NodeJs" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="NestJs" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/nestjs/nestjs-original.svg">
-  <img align="center" alt="PHP" height="45" width="45" src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg">
-  <img align="center" alt="Laravel" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/laravel/laravel-original.svg">
-</div>
+🎓 Telecommunications Engineer (Estácio, 2016)
+💬 Ask me about: Laravel, React, Inertia
 
-  ##
-  
-  <div>
-  <a href ="mailto:tharsilapaula@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href ="https://www.linkedin.com/in/tharsila-borges/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  </div>
-  
-  ## Profile Visits
-  
-  <p align="center" >   
-  <img src="https://profile-counter.glitch.me/tharsila/count.svg" />  
+### 🛠 Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,react,ts,js,tailwind,nodejs,nestjs,mysql,docker,git&perline=11" alt="Tech stack" />
 </p>
+
+<sub>Also: Inertia.js · shadcn/ui</sub>
+
+### 📊 Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharsila&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+### 📫 Contact
+
+<p>
+  <a href="mailto:tharsilapaula@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/tharsila-borges/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+![Profile views](https://komarev.com/ghpvc/?username=tharsila&color=7aa2f7&style=flat)
